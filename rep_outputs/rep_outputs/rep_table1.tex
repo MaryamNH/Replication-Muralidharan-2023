@@ -1,0 +1,25 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular*}{\hsize}{@{\hskip\tabcolsep\extracolsep\fill}l*{5}{c}}
+\toprule
+&\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}\
+&Total & NREGA & Wage labor & Self- employment & Misc.\
+& & & & & \
+\midrule
+Adjusted TE & 11282\sym{**} & 1285 & 7584\sym{***} & -4 & 2425\
+($\beta_{T}+0.36*\beta_{N}$) & (4380) & (1036) & (2697) & (3085) & (2442)\
+\vspace{2mm} & & & & & \
+Main effect & 10664\sym{***} & 1006\sym{*} & 6809\sym{***} & 1973 & 846\
+($\beta_T$) & (3573) & (583) & (2133) & (2561) & (2022)\
+\vspace{2mm} & & & & & \
+Nbhd effect & 618 & 279 & 775 & -1978 & 1579\
+($0.36*\beta_N$) & (2537) & (777) & (1062) & (1720) & (1642)\
+& & & & & \
+\midrule
+Baseline & Yes & No & No & No & No\
+Control mean & 68337.2 & 4740.4 & 24120.5 & 25748.4 & 13727.9\
+Adjusted \begin{math}R^2\end{math} & .040 & .015 & .053 & .017 & .013\
+Observations & 4856 & 4855 & 4856 & 4856 & 4856\
+\bottomrule
+\end{tabular*}
+}

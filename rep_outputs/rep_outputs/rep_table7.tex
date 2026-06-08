@@ -1,0 +1,24 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular*}{\hsize}{@{\hskip\tabcolsep\extracolsep\fill}l*{5}{c}}
+\toprule
+&\multicolumn{1}{c}{Annualized Expenditure \\ (Rs. per year)}&\multicolumn{1}{c}{Annualized Expenditure \\ (Rs. per year)}&\multicolumn{1}{c}{Total savings \\ (Rs.)}&\multicolumn{1}{c}{Total loans \\ (Rs.)}&\multicolumn{1}{c}{Owns land \\ (\%)}\
+&\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}\
+\midrule
+Adjusted TE ($\beta_T+0.36*\beta_N$) & 443 & 279 & 20382\sym{***} & 0\sym{**}\
+ & (4671) & (321) & (6402) & (0)\
+ & {4820} & {370} & {6356} & {0}\
+Main effect ($\beta_T$) & -914 & 50 & 11234\sym{**} & 0\sym{**}\
+ & (3888) & (279) & (4913) & (0)\
+ & {3692} & {303} & {4656} & {0}\
+Nbhd effect ($0.36*\beta_N$) & 1358 & 230 & 9149\sym{***} & 0\
+ & (2641) & (156) & (3306) & (0)\
+ & {2646} & {183} & {3441} & {0}\
+\midrule
+Survey & NREGA & NREGA & NREGA & NREGA\
+Control mean & 82414.2 & 2540.5 & 66403.6 & 0.6\
+Adjusted egin{math}R^2nd{math} & .017 & .020 & .014 & .031\
+Observations & 4859 & 4840 & 4873 & 4870\
+\bottomrule
+\end{tabular*}
+}

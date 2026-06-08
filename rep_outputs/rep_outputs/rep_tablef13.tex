@@ -1,0 +1,26 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{9}{c}}
+\hline\hline
+&\multicolumn{1}{c}{Total}&\multicolumn{3}{c}{By lending type}&\multicolumn{5}{c}{By purpose}\\\cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(lr){6-10}
+&\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}&\multicolumn{1}{c}{(7)}&\multicolumn{1}{c}{(8)}&\multicolumn{1}{c}{(9)}\
+& & Formal & Semi-Formal & Informal & Productive & \specialCellCenter{Smoothing \\ a shock} & Event & \specialCellCenter{Durables or \\ real estate} & Refinance\
+& & & & & & & & & \
+\hline
+Adjusted TE & 20090\sym{***} & 4164 & 1875 & 12378\sym{**} & -850 & 10992\sym{**} & 4859\sym{**} & 566 & 1373\
+($\beta_{T}+0.36*\beta_{N}$) & (6330) & (2910) & (1669) & (5536) & (2655) & (5185) & (2187) & (541) & (1704)\
+\vspace{2mm} &  &  &  &  &  &  &  &  & \
+\quad Main effect & 11237\sym{**} & 2947 & 127 & 7188\sym{*} & 413 & 5261 & 3876\sym{***} & 1278\sym{**} & 945\
+\quad ($\beta_T$) & (4912) & (2339) & (1024) & (4285) & (2152) & (3853) & (1482) & (505) & (1491)\
+\vspace{2mm} &  &  &  &  &  &  &  &  & \
+\quad Nbhd effect & 8853\sym{***} & 1217 & 1747\sym{**} & 5191\sym{*} & -1263 & 5731\sym{**} & 983 & -713\sym{*} & 428\
+\quad($0.36*\beta_N$) & (3196) & (1675) & (854) & (2738) & (1517) & (2835) & (1286) & (374) & (873)\
+ &  &  &  &  &  &  &  &  & \
+\hline
+Baseline lag & Yes & Yes & Yes & Yes & No & No & No & No & No\
+Control mean & 66403.6 & 14133.7 & 4749.5 & 46570.4 & 11337.1 & 37284.1 & 6735.8 & 1004.9 & 9602.1\
+Adjusted \begin{math}R^2\end{math} & .013 & .017 & .015 & .013 & .004 & .012 & .006 & .024 & .011\
+Observations & 4840 & 4840 & 4839 & 4839 & 4892 & 4892 & 4892 & 4892 & 4892\
+\hline\hline
+\end{tabular}
+}
